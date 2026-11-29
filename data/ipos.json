@@ -1433,7 +1433,7 @@
       "minDeposit": "2만원",
       "subscribeStart": "2026-11-24",
       "subscribeEnd": "2026-11-25",
-      "listDate": null,
+      "listDate": "2026-12-03",
       "brokers": [
         "신영"
       ],
@@ -1663,9 +1663,9 @@
       "id": "cis-chemical",
       "name": "씨아이에스케미칼",
       "score": null,
-      "minDeposit": "2.7만원~",
-      "subscribeStart": "2026-12-10",
-      "subscribeEnd": "2026-12-11",
+      "minDeposit": "2.5만원~",
+      "subscribeStart": "2027-01-21",
+      "subscribeEnd": "2027-01-22",
       "listDate": null,
       "brokers": [
         "KB"
@@ -1673,11 +1673,11 @@
       "videoUrl": null,
       "videoStartSeconds": null,
       "market": "코스닥",
-      "refundDate": "2026-12-15",
+      "refundDate": "2027-01-26",
       "code": "459650",
       "demand": {
-        "bandLow": 5400,
-        "bandHigh": 6800,
+        "bandLow": 5000,
+        "bandHigh": 6000,
         "offerPrice": null,
         "instCompetition": null,
         "lockupPct": null,
