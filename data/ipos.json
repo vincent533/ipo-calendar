@@ -1424,6 +1424,16 @@
         "grade": "D",
         "points": -4,
         "basis": "기관 173.42:1(−1), 확약 0.57%(−1), 유통 36.76%(−1), 공모가 하단 19,000원(−1)"
+      },
+      "result": {
+        "offerPrice": 19000,
+        "openPrice": 14050,
+        "openReturnPct": -26.05,
+        "minShares": 10,
+        "allottedShares": 10,
+        "allotmentNote": "일반청약 미달(0.89:1) → 청약 전량 배정 가정, 최소 10주(유진)",
+        "feeWon": 2000,
+        "profitWon": -51500
       }
     },
     {

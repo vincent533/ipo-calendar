@@ -1041,10 +1041,10 @@ DTSTAMP:20261118T130526Z
 DTSTART;VALUE=DATE:20261130
 DTEND;VALUE=DATE:20261201
 SUMMARY:[상장] 유캐스트
-DESCRIPTION:상장일 2026-11-30\n종합점수 영상 C+ · 자체 D\n최
- 소증거금 9.5만원\n주관사 유진\, 신영\n확정공모가 19\,000
- 원\n기관경쟁률 173.42:1\n달력 https://vincent533.github.io/ipo-cal
- endar/
+DESCRIPTION:상장일 2026-11-30\n시초가 수익률 -26.1%\n종합점수 
+ 영상 C+ · 자체 D\n최소증거금 9.5만원\n주관사 유진\, 신
+ 영\n확정공모가 19\,000원\n기관경쟁률 173.42:1\n달력 https://
+ vincent533.github.io/ipo-calendar/
 URL:https://vincent533.github.io/ipo-calendar/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
