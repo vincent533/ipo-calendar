@@ -1094,15 +1094,33 @@ DTSTAMP:20261118T130526Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261203
 SUMMARY:[청약] 엔키화이트햇
-DESCRIPTION:청약 2026-12-01 ~ 2026-12-02\n환불일 2026-12-04\n종합점
- 수 자체 예비\n최소증거금 6.5만원~\n주관사 신영\n달력 ht
- tps://vincent533.github.io/ipo-calendar/
+DESCRIPTION:청약 2026-12-01 ~ 2026-12-02\n환불일 2026-12-04\n상장일
+  2026-12-11\n종합점수 자체 A\n최소증거금 8.25만원\n주관사 
+ 신영\n확정공모가 16\,500원\n기관경쟁률 933.57:1\n달력 https
+ ://vincent533.github.io/ipo-calendar/
 URL:https://vincent533.github.io/ipo-calendar/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
 ACTION:DISPLAY
 DESCRIPTION:엔키화이트햇 청약 마감일
 TRIGGER;RELATED=START:P1DT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:nkey-whitehat-list@vincent533.github.io
+DTSTAMP:20261118T130526Z
+DTSTART;VALUE=DATE:20261211
+DTEND;VALUE=DATE:20261212
+SUMMARY:[상장] 엔키화이트햇
+DESCRIPTION:상장일 2026-12-11\n종합점수 자체 A\n최소증거금 8.
+ 25만원\n주관사 신영\n확정공모가 16\,500원\n기관경쟁률 93
+ 3.57:1\n달력 https://vincent533.github.io/ipo-calendar/
+URL:https://vincent533.github.io/ipo-calendar/
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:엔키화이트햇 오늘 상장
+TRIGGER;RELATED=START:PT8H30M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
