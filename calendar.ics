@@ -1130,8 +1130,9 @@ DTSTART;VALUE=DATE:20261202
 DTEND;VALUE=DATE:20261204
 SUMMARY:[청약] 우리투자스팩1호
 DESCRIPTION:청약 2026-12-02 ~ 2026-12-03\n환불일 2026-12-07\n종합점
- 수 자체 예비\n최소증거금 2만원\n주관사 우리\n확정공모
- 가 2\,000원\n달력 https://vincent533.github.io/ipo-calendar/
+ 수 자체 C\n최소증거금 2만원\n주관사 우리\n확정공모가 2
+ \,000원\n기관경쟁률 1\,150:1\n달력 https://vincent533.github.io/ip
+ o-calendar/
 URL:https://vincent533.github.io/ipo-calendar/
 TRANSP:TRANSPARENT
 BEGIN:VALARM
