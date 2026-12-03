@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-18T22:05:26+09:00",
+  "updatedAt": "2026-12-03T15:05:00+09:00",
   "items": [
     {
       "id": "nhspac34",
@@ -1467,6 +1467,23 @@
         "grade": "C",
         "points": 1,
         "basis": "스팩 · 기관 1275.8:1 · 확약 0% · 공모가 2,000원 고정이라 기대수익 작음"
+      },
+      "result": {
+        "offerPrice": 2000,
+        "openPrice": 2400,
+        "openReturnPct": 20.0,
+        "minShares": 10,
+        "allottedShares": 1.25,
+        "allotmentNote": "일반청약 경쟁률 253:1 → 10주 전량 배정 불가. 균등 기대값 약 1.25주(일반물량 20% 가정, 균등 50%, 청약건수 50만 가정; 추정)",
+        "lottery": true,
+        "fee": 2000,
+        "feeBroker": "신영",
+        "feeExpected": 2000,
+        "profitWon": -1500,
+        "profitIncludesFee": true,
+        "source": {
+          "prices": "https://captainjoo.xyz/ipo/2357"
+        }
       }
     },
     {
@@ -1775,8 +1792,8 @@
       "name": "태석광학",
       "score": null,
       "minDeposit": "8.75만원~",
-      "subscribeStart": "2026-12-14",
-      "subscribeEnd": "2026-12-15",
+      "subscribeStart": "2027-01-18",
+      "subscribeEnd": "2027-01-19",
       "listDate": null,
       "brokers": [
         "신한",
@@ -1785,7 +1802,7 @@
       "videoUrl": null,
       "videoStartSeconds": null,
       "market": "코스닥",
-      "refundDate": "2026-12-17",
+      "refundDate": "2027-01-21",
       "code": "0221D0",
       "demand": {
         "bandLow": 17500,
@@ -1952,6 +1969,38 @@
         "grade": "예비",
         "points": 0,
         "basis": "수요예측 전 · 대형(약 2천억)·환매청구권 부여, 결과 나오면 갱신"
+      }
+    },
+    {
+      "id": "bnk-spac4",
+      "name": "BNK스팩4호",
+      "score": null,
+      "minDeposit": "2만원",
+      "subscribeStart": "2027-01-11",
+      "subscribeEnd": "2027-01-12",
+      "listDate": null,
+      "brokers": [
+        "BNK"
+      ],
+      "videoUrl": null,
+      "videoStartSeconds": null,
+      "market": "코스닥",
+      "refundDate": "2027-01-14",
+      "demand": {
+        "bandLow": 2000,
+        "bandHigh": 2000,
+        "offerPrice": 2000,
+        "instCompetition": null,
+        "lockupPct": null,
+        "floatPct": null,
+        "marginPct": 100,
+        "source": "https://todaystk.kr/ipo"
+      },
+      "source": "https://www.38.co.kr/html/fund/index.htm?o=k",
+      "selfScore": {
+        "grade": "예비",
+        "points": 0,
+        "basis": "스팩 · 수요예측 결과 전 · 공모가 2,000원 고정이라 기대수익 작음"
       }
     }
   ]
