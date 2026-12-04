@@ -1554,39 +1554,6 @@
       }
     },
     {
-      "id": "innovo",
-      "name": "이노보테라퓨틱스",
-      "score": null,
-      "minDeposit": "10만원~",
-      "subscribeStart": "2026-12-07",
-      "subscribeEnd": "2026-12-08",
-      "listDate": null,
-      "brokers": [
-        "한투"
-      ],
-      "videoUrl": null,
-      "videoStartSeconds": null,
-      "market": "코스닥",
-      "refundDate": "2026-12-10",
-      "code": "464570",
-      "demand": {
-        "bandLow": 20000,
-        "bandHigh": 24000,
-        "offerPrice": null,
-        "instCompetition": null,
-        "lockupPct": null,
-        "floatPct": null,
-        "marginPct": 50,
-        "source": "https://www.38.co.kr/html/fund/?o=v&no=2351&l=&page=1"
-      },
-      "source": "https://www.38.co.kr/html/fund/?o=v&no=2351&l=&page=1",
-      "selfScore": {
-        "grade": "예비",
-        "points": 0,
-        "basis": "수요예측 결과 전 · 희망밴드만 확인"
-      }
-    },
-    {
       "id": "mothers-pharm",
       "name": "마더스제약",
       "score": null,
