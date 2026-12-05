@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T15:05:00+09:00",
+  "updatedAt": "2026-12-05T14:55:00+09:00",
   "items": [
     {
       "id": "nhspac34",
@@ -1527,7 +1527,7 @@
       "minDeposit": "2만원",
       "subscribeStart": "2026-12-02",
       "subscribeEnd": "2026-12-03",
-      "listDate": null,
+      "listDate": "2026-12-14",
       "brokers": [
         "우리"
       ],
@@ -1551,7 +1551,8 @@
         "grade": "C",
         "points": 1,
         "basis": "스팩 · 기관 1150:1 · 공모가 2,000원 고정이라 기대수익 작음"
-      }
+      },
+      "listDateSource": "https://kind.krx.co.kr/listinvstg/pubofrprogcomdetail.do?bzProcsNo=20260730000119&method=searchProgComDetailMain"
     },
     {
       "id": "mothers-pharm",
