@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T14:55:00+09:00",
+  "updatedAt": "2026-12-08T14:55:00+09:00",
   "items": [
     {
       "id": "nhspac34",
@@ -1347,9 +1347,16 @@
         "minShares": 10,
         "fee": 1500,
         "feeBroker": "IBK",
-        "profitWon": "확인중",
-        "allotmentNote": "균등 배정 주수 확인중",
-        "source": "https://www.sedaily.com/article/20116861"
+        "profitWon": 17297,
+        "allotmentNote": "균등 4주 확정 + 24.3% 확률로 1주 추첨, 기대값 4.24주 (균등물량 550,000주 / 청약 129,620건)",
+        "source": {
+          "prices": "https://www.sedaily.com/article/20116861",
+          "allotment": "https://npolaboratory.com/%ed%95%98%eb%82%98%ec%97%90%ec%96%b4%eb%a1%9c%eb%8b%a4%ec%9d%b4%eb%82%b4%eb%af%b9%ec%8a%a4-%ea%b3%b5%eb%aa%a8%ec%a3%bc-%ec%83%81%ec%9e%a5%ec%9d%bc-%eb%b0%b0%ec%a0%95/"
+        },
+        "allottedShares": 4.24,
+        "allotmentAvg": 4.24,
+        "lottery": true,
+        "profitIncludesFee": true
       }
     },
     {
@@ -1591,7 +1598,7 @@
       "id": "interx",
       "name": "인터엑스",
       "score": null,
-      "minDeposit": "5만원~",
+      "minDeposit": "4만원",
       "subscribeStart": "2026-12-09",
       "subscribeEnd": "2026-12-10",
       "listDate": null,
@@ -1607,18 +1614,18 @@
       "demand": {
         "bandLow": 10000,
         "bandHigh": 13000,
-        "offerPrice": null,
-        "instCompetition": null,
-        "lockupPct": null,
-        "floatPct": null,
+        "offerPrice": 8000,
+        "instCompetition": 83.81,
+        "lockupPct": 0.08,
+        "floatPct": 37.5,
         "marginPct": 50,
-        "source": "https://www.38.co.kr/html/fund/?o=v&no=2353&l=&page=1"
+        "source": "https://ipomoa.com/ipos/01ab12613538c9fc979f"
       },
       "source": "https://www.38.co.kr/html/fund/?o=v&no=2353&l=&page=1",
       "selfScore": {
-        "grade": "예비",
-        "points": 0,
-        "basis": "수요예측 결과 전 · 희망밴드만 확인"
+        "grade": "D",
+        "points": -6,
+        "basis": "기관 83.81:1(−2)·확약 0.08%(−1)·유통 37.5%(−1)·공모가 밴드 하단 미만 8,000원(−2)"
       }
     },
     {
@@ -1883,8 +1890,8 @@
       "name": "범한메카텍",
       "score": null,
       "minDeposit": "미정(밴드 하단 22,800원 기준)",
-      "subscribeStart": "2026-12-17",
-      "subscribeEnd": "2026-12-18",
+      "subscribeStart": "2027-01-25",
+      "subscribeEnd": "2027-01-26",
       "listDate": null,
       "brokers": [
         "NH",
@@ -1893,12 +1900,12 @@
       ],
       "videoUrl": null,
       "videoStartSeconds": null,
-      "refundDate": "2026-12-22",
+      "refundDate": "2027-01-28",
       "demand": {
         "band": "22,800~28,000",
         "note": "환매청구권 부여, 공모 1,984억(하단)"
       },
-      "source": "https://www.38.co.kr/html/fund/index.htm?o=k",
+      "source": "https://www.38.co.kr/html/fund/?o=v&no=2364&l=&page=1",
       "selfScore": {
         "grade": "예비",
         "points": 0,
