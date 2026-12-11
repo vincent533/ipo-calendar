@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T14:55:00+09:00",
+  "updatedAt": "2026-12-11T15:05:00+09:00",
   "items": [
     {
       "id": "nhspac34",
@@ -1496,7 +1496,7 @@
     {
       "id": "nkey-whitehat",
       "name": "엔키화이트햇",
-      "score": null,
+      "score": "B",
       "minDeposit": "8.25만원",
       "subscribeStart": "2026-12-01",
       "subscribeEnd": "2026-12-02",
@@ -1504,8 +1504,8 @@
       "brokers": [
         "신영"
       ],
-      "videoUrl": null,
-      "videoStartSeconds": null,
+      "videoUrl": "https://youtu.be/B7R5-mXDbXM?t=406",
+      "videoStartSeconds": 406,
       "market": "코스닥",
       "refundDate": "2026-12-04",
       "code": "0091L0",
@@ -1514,8 +1514,8 @@
         "bandHigh": 16500,
         "offerPrice": 16500,
         "instCompetition": 933.57,
-        "lockupPct": null,
-        "floatPct": null,
+        "lockupPct": 1.78,
+        "floatPct": 37.95,
         "marginPct": 50,
         "source": "https://www.etnews.com/20261130000445"
       },
@@ -1525,7 +1525,26 @@
         "points": 4,
         "basis": "기관 933.57:1(+2)·참여기관 98.4% 상단 이상(+1)·공모가 밴드 상단 16,500원(+1)·확약/유통 미확인·시총 1,749억 AI보안"
       },
-      "listDateSource": "https://www.newspim.com/news/view/20261130001346"
+      "listDateSource": "https://www.newspim.com/news/view/20261130001346",
+      "result": {
+        "offerPrice": 16500,
+        "openPrice": 40150,
+        "openReturnPct": 143.33,
+        "minShares": 10,
+        "allottedShares": 2.77,
+        "allotmentAvg": 2.77,
+        "allotmentNote": "균등 평균 2.77주 (2주 확정 + 77% 확률로 1주 추첨) · 일반청약 523.63:1, 76,590건",
+        "lottery": true,
+        "fee": 2000,
+        "feeBroker": "신영",
+        "feeExpected": 2000,
+        "profitWon": 63510.5,
+        "profitIncludesFee": true,
+        "source": {
+          "prices": "https://www.38.co.kr/html/fund/index.htm?o=nw",
+          "allotment": "https://kkigit.com/ipo/%EC%97%94%ED%82%A4%ED%99%94%EC%9D%B4%ED%8A%B8%ED%96%87"
+        }
+      }
     },
     {
       "id": "woori-spac1",
@@ -1564,7 +1583,7 @@
     {
       "id": "davio",
       "name": "다비오",
-      "score": null,
+      "score": "C+",
       "minDeposit": "5만원",
       "subscribeStart": "2026-12-09",
       "subscribeEnd": "2026-12-10",
@@ -1572,8 +1591,8 @@
       "brokers": [
         "대신"
       ],
-      "videoUrl": null,
-      "videoStartSeconds": null,
+      "videoUrl": "https://youtu.be/dItcVhB1grI?t=291",
+      "videoStartSeconds": 291,
       "market": "코스닥",
       "refundDate": "2026-12-14",
       "code": "0012G0",
@@ -1598,7 +1617,7 @@
     {
       "id": "interx",
       "name": "인터엑스",
-      "score": null,
+      "score": "C+",
       "minDeposit": "4만원",
       "subscribeStart": "2026-12-09",
       "subscribeEnd": "2026-12-10",
@@ -1607,8 +1626,8 @@
         "한투",
         "BNK"
       ],
-      "videoUrl": null,
-      "videoStartSeconds": null,
+      "videoUrl": "https://youtu.be/Vx_5euc_cmY?t=344",
+      "videoStartSeconds": 344,
       "market": "코스닥",
       "refundDate": "2026-12-14",
       "code": "480200",
@@ -1666,36 +1685,37 @@
     {
       "id": "destin-power",
       "name": "데스틴파워",
-      "score": null,
-      "minDeposit": "4만원~",
+      "score": "C+",
+      "minDeposit": "6만원",
       "subscribeStart": "2026-12-11",
       "subscribeEnd": "2026-12-14",
-      "listDate": "2026-12-23",
+      "listDate": "2026-12-22",
       "brokers": [
         "한투"
       ],
-      "videoUrl": null,
-      "videoStartSeconds": null,
+      "videoUrl": "https://youtu.be/4IIHn4h8aVM?t=311",
+      "videoStartSeconds": 311,
       "market": "코스닥",
       "refundDate": "2026-12-16",
       "code": "273940",
       "demand": {
         "bandLow": 8000,
         "bandHigh": 11000,
-        "offerPrice": null,
-        "instCompetition": null,
-        "lockupPct": null,
-        "floatPct": null,
+        "offerPrice": 6000,
+        "instCompetition": 217.02,
+        "lockupPct": 1.85,
+        "floatPct": 39.25,
         "marginPct": 50,
-        "source": "https://www.38.co.kr/html/fund/?o=v&no=2356&l=&page=1"
+        "source": "https://www.38.co.kr/html/fund/?o=v&no=2356&l=&page=1",
+        "floatShares": 5641640
       },
       "source": "https://www.38.co.kr/html/fund/?o=v&no=2356&l=&page=1",
       "selfScore": {
-        "grade": "예비",
-        "points": 0,
-        "basis": "수요예측 결과 전 · 희망밴드만 확인"
+        "grade": "D",
+        "points": -5,
+        "basis": "기관 217.02:1(−1)·확약 1.85%(−1)·유통 39.25%(−1)·공모가 밴드 하단 미만 6,000원(−2)"
       },
-      "listDateSource": "https://gongmonow.com/ipo/b202608102"
+      "listDateSource": "https://www.38.co.kr/html/fund/?o=v&no=2356&l=&page=1"
     },
     {
       "id": "xenon",
@@ -1765,46 +1785,13 @@
       }
     },
     {
-      "id": "kte",
-      "name": "KTE",
-      "score": null,
-      "minDeposit": "9.5만원~",
-      "subscribeStart": "2026-12-14",
-      "subscribeEnd": "2026-12-15",
-      "listDate": null,
-      "brokers": [
-        "NH"
-      ],
-      "videoUrl": null,
-      "videoStartSeconds": null,
-      "market": "코스닥",
-      "refundDate": "2026-12-17",
-      "code": "103060",
-      "demand": {
-        "bandLow": 19000,
-        "bandHigh": 23000,
-        "offerPrice": null,
-        "instCompetition": null,
-        "lockupPct": null,
-        "floatPct": null,
-        "marginPct": 50,
-        "source": "https://www.38.co.kr/html/fund/?o=v&no=2355&l=&page=1"
-      },
-      "source": "https://www.38.co.kr/html/fund/?o=v&no=2355&l=&page=1",
-      "selfScore": {
-        "grade": "예비",
-        "points": 0,
-        "basis": "수요예측 결과 전 · 희망밴드만 확인"
-      }
-    },
-    {
       "id": "mds-korea",
       "name": "엠디에스코리아",
       "score": null,
       "minDeposit": "4.75만원~",
       "subscribeStart": "2026-12-14",
       "subscribeEnd": "2026-12-15",
-      "listDate": null,
+      "listDate": "2026-12-23",
       "brokers": [
         "미래"
       ],
@@ -1820,12 +1807,15 @@
         "floatPct": null,
         "source": "https://todaystk.kr/ipo"
       },
-      "source": "https://todaystk.kr/ipo",
+      "source": "https://www.38.co.kr/html/fund/?o=v&no=2362&l=&page=1",
       "selfScore": {
         "grade": "예비",
         "points": 0,
         "basis": "수요예측 결과 전 · 신고서 기준가만 확인"
-      }
+      },
+      "listDateSource": "https://www.38.co.kr/html/fund/?o=v&no=2362&l=&page=1",
+      "code": "0159M0",
+      "market": "코스닥"
     },
     {
       "id": "enine-pay",
