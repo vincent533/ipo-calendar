@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:05:00+09:00",
+  "updatedAt": "2026-12-12T15:05:00+09:00",
   "items": [
     {
       "id": "nhspac34",
@@ -1721,7 +1721,7 @@
       "id": "xenon",
       "name": "제논",
       "score": null,
-      "minDeposit": "4.85만원~",
+      "minDeposit": "4만원",
       "subscribeStart": "2026-12-14",
       "subscribeEnd": "2026-12-15",
       "listDate": null,
@@ -1736,18 +1736,19 @@
       "demand": {
         "bandLow": 9700,
         "bandHigh": 12200,
-        "offerPrice": null,
-        "instCompetition": null,
-        "lockupPct": null,
-        "floatPct": null,
+        "offerPrice": 8000,
+        "instCompetition": 65.52,
+        "lockupPct": 0,
+        "floatPct": 29.07,
         "marginPct": 50,
-        "source": "https://www.38.co.kr/html/fund/?o=v&no=2341&l=&page=1"
+        "source": "https://www.38.co.kr/html/fund/?o=v&no=2341&l=&page=1",
+        "floatShares": 4166180
       },
       "source": "https://www.38.co.kr/html/fund/?o=v&no=2341&l=&page=1",
       "selfScore": {
-        "grade": "예비",
-        "points": 0,
-        "basis": "수요예측 결과 전 · 희망밴드만 확인"
+        "grade": "D",
+        "points": -5,
+        "basis": "기관 65.52:1(−2)·확약 0%(−1)·유통 29.07%(0)·공모가 밴드 하단 미만 8,000원(−2)"
       }
     },
     {
@@ -1788,7 +1789,7 @@
       "id": "mds-korea",
       "name": "엠디에스코리아",
       "score": null,
-      "minDeposit": "4.75만원~",
+      "minDeposit": "5.75만원",
       "subscribeStart": "2026-12-14",
       "subscribeEnd": "2026-12-15",
       "listDate": "2026-12-23",
@@ -1801,17 +1802,17 @@
       "demand": {
         "bandLow": 9500,
         "bandHigh": 11500,
-        "offerPrice": null,
-        "instCompetition": null,
-        "lockupPct": null,
+        "offerPrice": 11500,
+        "instCompetition": 879.92,
+        "lockupPct": 1.07,
         "floatPct": null,
-        "source": "https://todaystk.kr/ipo"
+        "source": "https://www.elsview.kr/ipo/00566418"
       },
       "source": "https://www.38.co.kr/html/fund/?o=v&no=2362&l=&page=1",
       "selfScore": {
-        "grade": "예비",
-        "points": 0,
-        "basis": "수요예측 결과 전 · 신고서 기준가만 확인"
+        "grade": "B",
+        "points": 2,
+        "basis": "기관 879.92:1(+2)·확약 1.07%(−1)·공모가 밴드 상단 11,500원(+1)·유통 미확인·샐러드/간편식 제조"
       },
       "listDateSource": "https://www.38.co.kr/html/fund/?o=v&no=2362&l=&page=1",
       "code": "0159M0",
