@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T15:05:00+09:00",
+  "updatedAt": "2026-12-14T14:52:09+09:00",
   "items": [
     {
       "id": "nhspac34",
@@ -1566,8 +1566,8 @@
         "bandLow": 2000,
         "bandHigh": 2000,
         "offerPrice": 2000,
-        "instCompetition": 1150,
-        "lockupPct": null,
+        "instCompetition": 1150.14,
+        "lockupPct": 0,
         "floatPct": null,
         "marginPct": 100,
         "source": "https://todaystk.kr/ipo"
@@ -1578,7 +1578,25 @@
         "points": 1,
         "basis": "스팩 · 기관 1150:1 · 공모가 2,000원 고정이라 기대수익 작음"
       },
-      "listDateSource": "https://kind.krx.co.kr/listinvstg/pubofrprogcomdetail.do?bzProcsNo=20260730000119&method=searchProgComDetailMain"
+      "listDateSource": "https://kind.krx.co.kr/listinvstg/pubofrprogcomdetail.do?bzProcsNo=20260730000119&method=searchProgComDetailMain",
+      "result": {
+        "offerPrice": 2000,
+        "openPrice": 2315,
+        "openReturnPct": 15.75,
+        "minShares": 10,
+        "allottedShares": 41,
+        "allotmentNote": "균등 41주(블로그 보도 기준, 추정) · 우리투자증권 단독 청약",
+        "lottery": false,
+        "fee": 2000,
+        "feeBroker": "우리",
+        "feeExpected": 2000,
+        "profitWon": 10915,
+        "profitIncludesFee": true,
+        "source": {
+          "prices": "https://captainjoo.xyz/ipo/2354",
+          "allotment": "https://tthottho.tistory.com/54"
+        }
+      }
     },
     {
       "id": "davio",
