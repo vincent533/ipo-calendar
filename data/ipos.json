@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T14:52:09+09:00",
+  "updatedAt": "2026-12-18T14:51:01+09:00",
   "items": [
     {
       "id": "nhspac34",
@@ -1630,7 +1630,28 @@
         "points": -6,
         "basis": "기관 74.28:1(−2)·확약 0%(−1)·유통 38.88%(−1)·공모가 밴드 하단 미만 10,000원(−2)"
       },
-      "listDateSource": "https://www.38.co.kr/html/fund/?o=v&no=2358&l=&page=1"
+      "listDateSource": "https://www.38.co.kr/html/fund/?o=v&no=2358&l=&page=1",
+      "result": {
+        "offerPrice": 10000,
+        "openPrice": 15130,
+        "openReturnPct": 51.3,
+        "minShares": 10,
+        "allottedShares": 10,
+        "allotmentAvg": 13.37,
+        "allotmentNote": "10주 전량 배정 · 최소 10주 → 균등 평균 13.37주(13주 + 37% 추첨)가 신청량보다 많아 10주 전량 배정 · 일반청약 5.22:1, 7,948건",
+        "lottery": false,
+        "fee": 2000,
+        "feeBroker": "대신",
+        "feeWaivedIfNotAllotted": true,
+        "feeExpected": 2000,
+        "profitWon": 49300,
+        "profitIncludesFee": true,
+        "source": {
+          "prices": "https://www.38.co.kr/html/fund/index.htm?o=nw",
+          "allotment": "https://kkigit.com/ipo/%EB%8B%A4%EB%B9%84%EC%98%A4",
+          "fee": "https://gongmoday.com/guide/%EC%B2%AD%EC%95%BD-%EC%88%98%EC%88%98%EB%A3%8C/"
+        }
+      }
     },
     {
       "id": "interx",
@@ -1738,16 +1759,16 @@
     {
       "id": "xenon",
       "name": "제논",
-      "score": null,
+      "score": "C+",
       "minDeposit": "4만원",
       "subscribeStart": "2026-12-14",
       "subscribeEnd": "2026-12-15",
-      "listDate": null,
+      "listDate": "2026-12-24",
       "brokers": [
         "삼성"
       ],
-      "videoUrl": null,
-      "videoStartSeconds": null,
+      "videoUrl": "https://youtu.be/YkFT1QO3hoQ?t=402",
+      "videoStartSeconds": 402,
       "market": "코스닥",
       "refundDate": "2026-12-17",
       "code": "0158J0",
@@ -1767,7 +1788,8 @@
         "grade": "D",
         "points": -5,
         "basis": "기관 65.52:1(−2)·확약 0%(−1)·유통 29.07%(0)·공모가 밴드 하단 미만 8,000원(−2)"
-      }
+      },
+      "listDateSource": "https://www.38.co.kr/html/fund/?o=v&no=2341&l=&page=1"
     },
     {
       "id": "taeseok-optics",
@@ -1806,7 +1828,7 @@
     {
       "id": "mds-korea",
       "name": "엠디에스코리아",
-      "score": null,
+      "score": "B+",
       "minDeposit": "5.75만원",
       "subscribeStart": "2026-12-14",
       "subscribeEnd": "2026-12-15",
@@ -1814,8 +1836,8 @@
       "brokers": [
         "미래"
       ],
-      "videoUrl": null,
-      "videoStartSeconds": null,
+      "videoUrl": "https://youtu.be/GhQlHTR1Vv8?t=367",
+      "videoStartSeconds": 367,
       "refundDate": "2026-12-17",
       "demand": {
         "bandLow": 9500,
