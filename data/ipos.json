@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T14:51:01+09:00",
+  "updatedAt": "2026-12-23T09:48:45+09:00",
   "items": [
     {
       "id": "nhspac34",
@@ -1686,7 +1686,28 @@
         "points": -6,
         "basis": "기관 83.81:1(−2)·확약 0.08%(−1)·유통 37.5%(−1)·공모가 밴드 하단 미만 8,000원(−2)"
       },
-      "listDateSource": "https://www.38.co.kr/html/fund/?o=v&no=2353&l=&page=1"
+      "listDateSource": "https://www.38.co.kr/html/fund/?o=v&no=2353&l=&page=1",
+      "result": {
+        "offerPrice": 8000,
+        "openPrice": 17700,
+        "openReturnPct": 121.25,
+        "minShares": 10,
+        "allottedShares": 10,
+        "allotmentAvg": 22.77,
+        "allotmentNote": "10주 전량 배정 · 최소 10주 → 균등 평균 22.77주(22주 확정 + 77% 확률로 1주 추첨)가 신청량보다 많아 10주 전량 배정 · 일반청약 1.61:1, 8,102건 · 한투·BNK 합산 평균",
+        "lottery": false,
+        "fee": 2000,
+        "feeBroker": "한투",
+        "feeWaivedIfNotAllotted": false,
+        "feeExpected": 2000,
+        "profitWon": 95000,
+        "profitIncludesFee": true,
+        "source": {
+          "prices": "https://www.38.co.kr/html/fund/index.htm?o=nw",
+          "allotment": "https://kkigit.com/ipo/%EC%9D%B8%ED%84%B0%EC%97%91%EC%8A%A4",
+          "fee": "https://securities.koreainvestment.com/main/customer/guide/_static/TF04ae040100.shtm"
+        }
+      }
     },
     {
       "id": "cis-chemical",
@@ -1754,7 +1775,28 @@
         "points": -5,
         "basis": "기관 217.02:1(−1)·확약 1.85%(−1)·유통 39.25%(−1)·공모가 밴드 하단 미만 6,000원(−2)"
       },
-      "listDateSource": "https://www.38.co.kr/html/fund/?o=v&no=2356&l=&page=1"
+      "listDateSource": "https://www.38.co.kr/html/fund/?o=v&no=2356&l=&page=1",
+      "result": {
+        "offerPrice": 6000,
+        "openPrice": 17310,
+        "openReturnPct": 188.5,
+        "minShares": 20,
+        "allottedShares": 7.9,
+        "allotmentAvg": 7.9,
+        "allotmentNote": "균등 평균 7.90주 (7주 확정 + 90% 확률로 1주 추첨) · 일반청약 41.38:1, 31,646건",
+        "lottery": true,
+        "fee": 2000,
+        "feeBroker": "한투",
+        "feeWaivedIfNotAllotted": false,
+        "feeExpected": 2000,
+        "profitWon": 87349,
+        "profitIncludesFee": true,
+        "source": {
+          "prices": "https://www.38.co.kr/html/fund/index.htm?o=nw",
+          "allotment": "https://kkigit.com/ipo/%EB%8D%B0%EC%8A%A4%ED%8B%B4%ED%8C%8C%EC%9B%8C",
+          "fee": "https://securities.koreainvestment.com/main/customer/guide/_static/TF04ae040100.shtm"
+        }
+      }
     },
     {
       "id": "xenon",
@@ -1856,7 +1898,28 @@
       },
       "listDateSource": "https://www.38.co.kr/html/fund/?o=v&no=2362&l=&page=1",
       "code": "0159M0",
-      "market": "코스닥"
+      "market": "코스닥",
+      "result": {
+        "offerPrice": 11500,
+        "openPrice": 23500,
+        "openReturnPct": 104.35,
+        "minShares": 10,
+        "allottedShares": 1.66,
+        "allotmentAvg": 1.66,
+        "allotmentNote": "균등 평균 1.66주 (1주 확정 + 66% 확률로 1주 추첨) · 일반청약 1,795.57:1, 169,781건 · 미래 수수료는 미배정 면제 문구 미확인 → 전액 차감",
+        "lottery": true,
+        "fee": 2000,
+        "feeBroker": "미래",
+        "feeWaivedIfNotAllotted": false,
+        "feeExpected": 2000,
+        "profitWon": 17920,
+        "profitIncludesFee": true,
+        "source": {
+          "prices": "https://www.38.co.kr/html/fund/index.htm?o=nw",
+          "allotment": "https://kkigit.com/ipo/%EC%97%A0%EB%94%94%EC%97%90%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84",
+          "fee": "https://gongmoday.com/guide/%EC%B2%AD%EC%95%BD-%EC%88%98%EC%88%98%EB%A3%8C/"
+        }
+      }
     },
     {
       "id": "enine-pay",
@@ -1871,7 +1934,9 @@
       ],
       "videoUrl": null,
       "videoStartSeconds": null,
+      "market": "코스닥",
       "refundDate": "2027-01-22",
+      "code": "0013H0",
       "demand": {
         "bandLow": 7500,
         "bandHigh": 10500,
@@ -1879,6 +1944,7 @@
         "instCompetition": null,
         "lockupPct": null,
         "floatPct": null,
+        "marginPct": 50,
         "source": "https://todaystk.kr/ipo"
       },
       "source": "https://www.38.co.kr/html/fund/?o=v&no=2361&l=&page=1",
@@ -1902,7 +1968,9 @@
       ],
       "videoUrl": null,
       "videoStartSeconds": null,
+      "market": "코스닥",
       "refundDate": "2027-01-29",
+      "code": "483490",
       "demand": {
         "bandLow": 15000,
         "bandHigh": 18000,
@@ -1910,6 +1978,7 @@
         "instCompetition": null,
         "lockupPct": null,
         "floatPct": null,
+        "marginPct": 50,
         "source": "https://todaystk.kr/ipo"
       },
       "source": "https://todaystk.kr/ipo",
@@ -1934,10 +2003,20 @@
       ],
       "videoUrl": null,
       "videoStartSeconds": null,
+      "market": "코스닥",
       "refundDate": "2027-01-28",
+      "code": "370850",
       "demand": {
+        "bandLow": 22800,
+        "bandHigh": 28000,
+        "offerPrice": null,
+        "instCompetition": null,
+        "lockupPct": null,
+        "floatPct": null,
+        "marginPct": 50,
         "band": "22,800~28,000",
-        "note": "환매청구권 부여, 공모 1,984억(하단)"
+        "note": "환매청구권 부여, 공모 1,984억(하단)",
+        "source": "https://www.38.co.kr/html/fund/?o=v&no=2364&l=&page=1"
       },
       "source": "https://www.38.co.kr/html/fund/?o=v&no=2364&l=&page=1",
       "selfScore": {
@@ -1961,6 +2040,7 @@
       "videoStartSeconds": null,
       "market": "코스닥",
       "refundDate": "2027-01-14",
+      "code": "0259N0",
       "demand": {
         "bandLow": 2000,
         "bandHigh": 2000,
@@ -1994,6 +2074,7 @@
       "videoStartSeconds": null,
       "market": "코스닥",
       "refundDate": "2027-01-18",
+      "code": "450550",
       "demand": {
         "bandLow": 21000,
         "bandHigh": 26000,
@@ -2009,6 +2090,40 @@
         "grade": "예비",
         "points": 0,
         "basis": "수요예측 결과 전 · 희망밴드만 확인"
+      }
+    },
+    {
+      "id": "byda",
+      "name": "바이다",
+      "score": null,
+      "minDeposit": "3.5만원~",
+      "subscribeStart": "2027-02-02",
+      "subscribeEnd": "2027-02-03",
+      "listDate": null,
+      "brokers": [
+        "NH"
+      ],
+      "videoUrl": null,
+      "videoStartSeconds": null,
+      "market": "코스닥",
+      "refundDate": "2027-02-05",
+      "code": "489620",
+      "demand": {
+        "bandLow": 7000,
+        "bandHigh": 9000,
+        "offerPrice": null,
+        "instCompetition": null,
+        "lockupPct": null,
+        "floatPct": null,
+        "marginPct": 50,
+        "note": "일반청약자 환매청구권(공모가의 90%) 부여, 공모 154억~198억",
+        "source": "https://www.38.co.kr/html/fund/?o=v&no=2367&l=&page=1"
+      },
+      "source": "https://www.38.co.kr/html/fund/?o=v&no=2367&l=&page=1",
+      "selfScore": {
+        "grade": "예비",
+        "points": 0,
+        "basis": "수요예측 결과 전 · 희망밴드만 확인 · 일반청약자 환매청구권(공모가 90%) 부여"
       }
     }
   ]
