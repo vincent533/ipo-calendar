@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T09:48:45+09:00",
+  "updatedAt": "2026-12-24T15:10:00+09:00",
   "items": [
     {
       "id": "nhspac34",
@@ -1802,7 +1802,7 @@
       "id": "xenon",
       "name": "제논",
       "score": "C+",
-      "minDeposit": "4만원",
+      "minDeposit": "8만원",
       "subscribeStart": "2026-12-14",
       "subscribeEnd": "2026-12-15",
       "listDate": "2026-12-24",
@@ -1831,7 +1831,28 @@
         "points": -5,
         "basis": "기관 65.52:1(−2)·확약 0%(−1)·유통 29.07%(0)·공모가 밴드 하단 미만 8,000원(−2)"
       },
-      "listDateSource": "https://www.38.co.kr/html/fund/?o=v&no=2341&l=&page=1"
+      "listDateSource": "https://www.38.co.kr/html/fund/?o=v&no=2341&l=&page=1",
+      "result": {
+        "offerPrice": 8000,
+        "openPrice": 25300,
+        "openReturnPct": 216.25,
+        "minShares": 20,
+        "allottedShares": 5.27,
+        "allotmentAvg": 5.27,
+        "allotmentNote": "균등 평균 5.27주 (5주 확정 + 27% 확률로 1주 추첨) · 일반청약 123.88:1, 41,756건",
+        "lottery": true,
+        "fee": 2000,
+        "feeBroker": "삼성",
+        "feeWaivedIfNotAllotted": true,
+        "feeExpected": 2000,
+        "profitWon": 89171,
+        "profitIncludesFee": true,
+        "source": {
+          "prices": "https://www.38.co.kr/html/fund/index.htm?o=nw",
+          "allotment": "https://kkigit.com/ipo/%EC%A0%9C%EB%85%BC",
+          "fee": "https://gongmoday.com/guide/%EC%B2%AD%EC%95%BD-%EC%88%98%EC%88%98%EB%A3%8C/"
+        }
+      }
     },
     {
       "id": "taeseok-optics",
@@ -2124,6 +2145,41 @@
         "grade": "예비",
         "points": 0,
         "basis": "수요예측 결과 전 · 희망밴드만 확인 · 일반청약자 환매청구권(공모가 90%) 부여"
+      }
+    },
+    {
+      "id": "bnb-korea",
+      "name": "비앤비코리아",
+      "score": null,
+      "minDeposit": "60만원~",
+      "subscribeStart": "2027-01-21",
+      "subscribeEnd": "2027-01-22",
+      "listDate": null,
+      "brokers": [
+        "미래"
+      ],
+      "videoUrl": null,
+      "videoStartSeconds": null,
+      "market": "코스닥",
+      "refundDate": "2027-01-26",
+      "code": "219730",
+      "demand": {
+        "bandLow": 60000,
+        "bandHigh": 70000,
+        "offerPrice": null,
+        "instCompetition": null,
+        "lockupPct": null,
+        "floatPct": 33.01,
+        "floatShares": 2053000,
+        "marginPct": 50,
+        "note": "구주매출 54.6%(1,120,000주) · 환매청구권 없음 · 공모금액 1,232억~1,437억 · 미래에셋 최소 20주",
+        "source": "https://www.38.co.kr/html/fund/?o=v&no=2368&l=&page=1"
+      },
+      "source": "https://www.38.co.kr/html/fund/?o=v&no=2368&l=&page=1",
+      "selfScore": {
+        "grade": "예비",
+        "points": 0,
+        "basis": "수요예측 결과 전 · 희망밴드만 확인 · 화장품 ODM(하이트진로 계열) · 구주매출 54.6%·유통 33.01%·환매청구권 없음"
       }
     }
   ]
