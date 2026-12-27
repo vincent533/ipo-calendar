@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T15:10:00+09:00",
+  "updatedAt": "2026-12-27T15:05:00+09:00",
   "items": [
     {
       "id": "nhspac34",
@@ -1657,7 +1657,7 @@
       "id": "interx",
       "name": "인터엑스",
       "score": "C+",
-      "minDeposit": "4만원",
+      "minDeposit": "8만원",
       "subscribeStart": "2026-12-09",
       "subscribeEnd": "2026-12-10",
       "listDate": "2026-12-21",
@@ -1691,21 +1691,22 @@
         "offerPrice": 8000,
         "openPrice": 17700,
         "openReturnPct": 121.25,
-        "minShares": 10,
-        "allottedShares": 10,
+        "minShares": 20,
+        "allottedShares": 20,
         "allotmentAvg": 22.77,
-        "allotmentNote": "10주 전량 배정 · 최소 10주 → 균등 평균 22.77주(22주 확정 + 77% 확률로 1주 추첨)가 신청량보다 많아 10주 전량 배정 · 일반청약 1.61:1, 8,102건 · 한투·BNK 합산 평균",
+        "allotmentNote": "20주 전량 배정 · 한국투자증권 최소 20주 → 균등 평균 22.77주(22주 확정 + 77% 확률로 1주 추첨)가 신청량보다 많아 20주 전량 배정 · 일반청약 1.61:1, 8,102건 · 한투·BNK 합산 평균 · BNK 최소 청약은 50주",
         "lottery": false,
         "fee": 2000,
         "feeBroker": "한투",
         "feeWaivedIfNotAllotted": false,
         "feeExpected": 2000,
-        "profitWon": 95000,
+        "profitWon": 192000,
         "profitIncludesFee": true,
         "source": {
           "prices": "https://www.38.co.kr/html/fund/index.htm?o=nw",
           "allotment": "https://kkigit.com/ipo/%EC%9D%B8%ED%84%B0%EC%97%91%EC%8A%A4",
-          "fee": "https://securities.koreainvestment.com/main/customer/guide/_static/TF04ae040100.shtm"
+          "fee": "https://securities.koreainvestment.com/main/customer/guide/_static/TF04ae040100.shtm",
+          "minShares": "https://glasswallet.com/blog/interx-ipo-analysis/"
         }
       }
     },
@@ -1892,7 +1893,7 @@
       "id": "mds-korea",
       "name": "엠디에스코리아",
       "score": "B+",
-      "minDeposit": "5.75만원",
+      "minDeposit": "11.5만원",
       "subscribeStart": "2026-12-14",
       "subscribeEnd": "2026-12-15",
       "listDate": "2026-12-23",
@@ -1924,10 +1925,10 @@
         "offerPrice": 11500,
         "openPrice": 23500,
         "openReturnPct": 104.35,
-        "minShares": 10,
+        "minShares": 20,
         "allottedShares": 1.66,
         "allotmentAvg": 1.66,
-        "allotmentNote": "균등 평균 1.66주 (1주 확정 + 66% 확률로 1주 추첨) · 일반청약 1,795.57:1, 169,781건 · 미래 수수료는 미배정 면제 문구 미확인 → 전액 차감",
+        "allotmentNote": "균등 평균 1.66주 (1주 확정 + 66% 확률로 1주 추첨) · 일반청약 1,795.57:1, 169,781건 · 미래 수수료는 미배정 면제 문구 미확인 → 전액 차감 · 최소 청약 20주",
         "lottery": true,
         "fee": 2000,
         "feeBroker": "미래",
@@ -1938,7 +1939,8 @@
         "source": {
           "prices": "https://www.38.co.kr/html/fund/index.htm?o=nw",
           "allotment": "https://kkigit.com/ipo/%EC%97%A0%EB%94%94%EC%97%90%EC%8A%A4%EC%BD%94%EB%A6%AC%EC%95%84",
-          "fee": "https://gongmoday.com/guide/%EC%B2%AD%EC%95%BD-%EC%88%98%EC%88%98%EB%A3%8C/"
+          "fee": "https://gongmoday.com/guide/%EC%B2%AD%EC%95%BD-%EC%88%98%EC%88%98%EB%A3%8C/",
+          "minShares": "https://glasswallet.com/blog/mds-korea-ipo-analysis/"
         }
       }
     },
